@@ -132,24 +132,43 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
   .lang-panel[lang="en"] h1 { font-size: 26px; }
   .lang-panel[lang="ja"] h1 { font-size: 25px; }
 }
+
+/* Developer introduction: a distinct greeting and a readable body column. */
+.about-inner { align-items: start; }
+.about-copy { display: grid; gap: 16px; min-width: 0; max-width: 40em; }
+.about-copy p { max-width: none; }
+.about-copy .about-intro { color: #fff; font-weight: 500; }
+.lang-panel[lang="ko"] .about-copy p { text-wrap: pretty; }
+.lang-panel[lang="en"] .about-copy { max-width: 34em; }
+.lang-panel[lang="en"] .about-copy p { text-wrap: pretty; }
+.lang-panel[lang="ja"] .about-copy { max-width: 37em; }
+@media (max-width: 850px) {
+  .about-inner { gap: 18px; }
+}
+@media (max-width: 700px) {
+  .about-inner { padding-block: 36px 40px; gap: 16px; }
+  .about-copy { gap: 12px; }
+  .about-copy p { font-size: 16px; }
+  .lang-panel[lang="ja"] .about-copy p { font-size: 15px; line-height: 1.9; }
+}
 </style></head><body>
 <header><div class="wrap"><a class="brand" id="brand" href="#ko">1250</a><nav class="nav" aria-label="Language"><a href="#ko" data-lang="ko">한국어</a><a href="#en" data-lang="en">EN</a><a href="#ja" data-lang="ja">日本語</a></nav></div></header>
 <main><article class="lang-panel" id="ko" lang="ko">
 <section class="hero"><div class="wrap hero-inner"><div class="hero-copy"><p class="product-name">1250</p><h1>사진기자가 만든<br> 아이폰 카메라.</h1><p class="intro">흔들림은 줄이고, 셔터음은 조용하게.</p><a class="download" href="https://apps.apple.com/kr/app/1-250/id6831978884">App Store에서 다운로드 <span aria-hidden="true">↗</span></a><p class="note">무료 다운로드 · 인앱 결제 제공</p></div><div class="product"><img class="app-icon" src="./app-icon.png" alt="1250" width="1024" height="1024"></div></div></section>
 <section class="wrap details"><h2>촬영부터 송고까지</h2><dl><div><dt>셔터속도</dt><dd>셔터속도의 하한을 설정하면 ISO는 자동으로 조절됩니다.</dd></div><div><dt>조용한 촬영</dt><dd>셔터음을 줄였습니다. 촬영음은 기기와 설정에 따라 달라질 수 있습니다.</dd></div><div><dt>한 손 조작</dt><dd>노출 보정, 렌즈 전환, 화이트밸런스 등 주요 설정을 한 손으로.</dd></div><div><dt>편집과 송고</dt><dd>컬러 프리셋, 사진 편집, 공유, IPTC 캡션과 FTP 전송.</dd></div></dl></section>
-<section class="about"><div class="wrap about-inner"><h2>만든 사람</h2><p>안녕하세요. 동아일보 사진기자 송은석입니다. 아이폰으로 사진을 찍을 때 아쉬웠던 부분이 있어 직접 만들어 보고 싶었습니다. 아이들의 일상부터 취재 현장까지, 제가 쓰려고 만든 카메라입니다.</p></div></section>
+<section class="about"><div class="wrap about-inner"><h2>만든 사람</h2><div class="about-copy"><p class="about-intro">안녕하세요. 동아일보 사진기자 송은석입니다.</p><p>아이폰으로 사진을 찍을 때 아쉬웠던 부분이 있어 직접 만들어 보고 싶었습니다. 아이들의 일상부터 취재 현장까지, 제가 쓰려고 만든 카메라입니다.</p></div></div></section>
 <section class="wrap support" id="support-ko"><h2>앱 지원</h2><p>사용 중 문제가 생기거나 궁금한 점이 있으면 이메일로 문의해 주세요. 오류 신고 시 iPhone 모델, iOS 버전, 앱 버전과 문제가 발생한 상황을 알려주시면 도움이 됩니다.</p><a href="mailto:eunseokthomas@gmail.com">eunseokthomas@gmail.com</a></section>
 </article>
 <article class="lang-panel" id="en" lang="en">
 <section class="hero"><div class="wrap hero-inner"><div class="hero-copy"><p class="product-name">1250</p><h1><span class="headline-line">An iPhone camera</span> <span class="headline-line">by a photojournalist.</span></h1><p class="intro">Less blur. A quieter shutter.</p><a class="download" href="https://apps.apple.com/us/app/1-250/id6831978884">Download on the App Store <span aria-hidden="true">↗</span></a><p class="note">Free download · In-app purchases</p></div><div class="product"><img class="app-icon" src="./app-icon.png" alt="1250" width="1024" height="1024"></div></div></section>
 <section class="wrap details"><h2>From capture to delivery</h2><dl><div><dt>Shutter speed</dt><dd>Set a minimum shutter speed and let ISO adjust automatically.</dd></div><div><dt>Quiet shooting</dt><dd>Reduced shutter sound. Sound may vary by device and settings.</dd></div><div><dt>One-handed control</dt><dd>Adjust exposure, switch lenses and set white balance with one hand.</dd></div><div><dt>Editing and delivery</dt><dd>Color presets, editing, sharing, IPTC captions and FTP transfer.</dd></div></dl></section>
-<section class="about"><div class="wrap about-inner"><h2>About the developer</h2><p>I'm Eunseok Song, a photojournalist at The Dong-A Ilbo in South Korea. There were a few things I found lacking when shooting with an iPhone, so I wanted to build my own camera. I built this camera for my own use, from family life to assignments in the field.</p></div></section>
+<section class="about"><div class="wrap about-inner"><h2>About the developer</h2><div class="about-copy"><p class="about-intro">I'm Eunseok Song, a photojournalist at The Dong-A Ilbo in South Korea.</p><p>There were a few things I found lacking when shooting with an iPhone, so I wanted to build my own camera. I built this camera for my own use, from family life to assignments in the field.</p></div></div></section>
 <section class="wrap support" id="support-en"><h2>Support</h2><p>For questions or bug reports, please email me. Include your iPhone model, iOS version, app version and the circumstances of the issue.</p><a href="mailto:eunseokthomas@gmail.com">eunseokthomas@gmail.com</a></section>
 </article>
 <article class="lang-panel" id="ja" lang="ja">
 <section class="hero"><div class="wrap hero-inner"><div class="hero-copy"><p class="product-name">1250</p><h1><span class="headline-line">写真記者が作った</span> <span class="headline-line">iPhoneカメラ。</span></h1><p class="intro">ブレを抑えて、シャッター音は静かに。</p><a class="download" href="https://apps.apple.com/jp/app/1-250/id6831978884">App Storeでダウンロード <span aria-hidden="true">↗</span></a><p class="note">無料ダウンロード · アプリ内課金あり</p></div><div class="product"><img class="app-icon" src="./app-icon.png" alt="1250" width="1024" height="1024"></div></div></section>
 <section class="wrap details"><h2>撮影から送稿まで</h2><dl><div><dt>シャッタースピード</dt><dd>シャッタースピードの下限を設定し、ISO感度は自動調整。</dd></div><div><dt>静かな撮影</dt><dd>シャッター音を抑えています。撮影音は端末や設定によって異なります。</dd></div><div><dt>片手操作</dt><dd>露出補正、レンズ切り替え、ホワイトバランスなどを片手で。</dd></div><div><dt>編集と送稿</dt><dd>カラープリセット、写真編集、共有、IPTCキャプション、FTP転送。</dd></div></dl></section>
-<section class="about"><div class="wrap about-inner"><h2>開発者について</h2><p>韓国の日刊紙・東亜日報の写真記者、ソン・ウンソクです。iPhoneで撮影するときに物足りなさを感じることがあり、自分でカメラを作ってみたいと思いました。子どもたちの日常から取材現場まで、自分が使うために作ったカメラです。</p></div></section>
+<section class="about"><div class="wrap about-inner"><h2>開発者について</h2><div class="about-copy"><p class="about-intro">韓国の日刊紙・東亜日報の写真記者、ソン・ウンソクです。</p><p>iPhoneで撮影するときに物足りなさを感じることがあり、自分でカメラを作ってみたいと思いました。子どもたちの日常から取材現場まで、自分が使うために作ったカメラです。</p></div></div></section>
 <section class="wrap support" id="support-ja"><h2>サポート</h2><p>ご質問や不具合のご報告はメールでお問い合わせください。不具合の場合はiPhoneの機種、iOSのバージョン、アプリのバージョン、発生状況をお知らせください。</p><a href="mailto:eunseokthomas@gmail.com">eunseokthomas@gmail.com</a></section>
 </article></main>
 <footer><div class="wrap footer-inner"><span>© 1250</span><a id="support-link" href="#support-ko">Support</a></div></footer>
