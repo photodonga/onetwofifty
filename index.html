@@ -102,6 +102,36 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
   .product-name { font-size: 29px; }
   h1, .lang-panel[lang="en"] h1 { font-size: 28px; }
 }
+
+/* Locale-specific typography: preserve the shared layout, adjust text rhythm. */
+.lang-panel[lang="en"] { word-break: normal; overflow-wrap: break-word; }
+.lang-panel[lang="en"] h1 { font-size: clamp(34px, 3.9vw, 50px); letter-spacing: -.035em; line-height: 1.16; }
+.lang-panel[lang="en"] h2 { letter-spacing: -.025em; line-height: 1.25; text-wrap: balance; }
+.lang-panel[lang="en"] .intro { letter-spacing: 0; }
+.lang-panel[lang="en"] dd, .lang-panel[lang="en"] .about p, .lang-panel[lang="en"] .support p { line-height: 1.65; }
+.lang-panel[lang="ja"] { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif; line-break: strict; word-break: normal; }
+.lang-panel[lang="ja"] h1 { font-size: clamp(34px, 4vw, 50px); font-weight: 700; letter-spacing: .015em; line-height: 1.35; }
+.lang-panel[lang="ja"] h2 { letter-spacing: .015em; line-height: 1.5; }
+.lang-panel[lang="ja"] .intro { letter-spacing: .01em; line-height: 1.8; }
+.lang-panel[lang="ja"] dt { font-weight: 650; line-height: 1.6; }
+.lang-panel[lang="ja"] dd, .lang-panel[lang="ja"] .about p, .lang-panel[lang="ja"] .support p { letter-spacing: .015em; line-height: 1.9; }
+.lang-panel[lang="en"] .headline-line, .lang-panel[lang="ja"] .headline-line { display: block; }
+@media (max-width: 700px) {
+  .lang-panel[lang="en"] h1 { font-size: clamp(28px, 7.7vw, 40px); line-height: 1.18; letter-spacing: -.035em; text-wrap: initial; }
+  .lang-panel[lang="en"] h2 { font-size: 23px; text-wrap: initial; }
+  .lang-panel[lang="en"] .intro { line-height: 1.55; }
+  .lang-panel[lang="en"] .download { font-size: 14px; }
+  .lang-panel[lang="ja"] h1 { font-size: clamp(27px, 7.5vw, 38px); line-height: 1.4; letter-spacing: .005em; text-wrap: initial; }
+  .lang-panel[lang="ja"] h2 { font-size: 22px; }
+  .lang-panel[lang="ja"] .intro { font-size: 15px; line-height: 1.8; }
+  .lang-panel[lang="ja"] .download { font-size: 14px; }
+  .lang-panel[lang="ja"] dt { font-size: 15px; }
+  .lang-panel[lang="ja"] dd, .lang-panel[lang="ja"] .support p { font-size: 15px; }
+}
+@media (max-width: 360px) {
+  .lang-panel[lang="en"] h1 { font-size: 26px; }
+  .lang-panel[lang="ja"] h1 { font-size: 25px; }
+}
 </style></head><body>
 <header><div class="wrap"><a class="brand" id="brand" href="#ko">1250</a><nav class="nav" aria-label="Language"><a href="#ko" data-lang="ko">한국어</a><a href="#en" data-lang="en">EN</a><a href="#ja" data-lang="ja">日本語</a></nav></div></header>
 <main><article class="lang-panel" id="ko" lang="ko">
@@ -111,13 +141,13 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
 <section class="wrap support" id="support-ko"><h2>앱 지원</h2><p>사용 중 문제가 생기거나 궁금한 점이 있으면 이메일로 문의해 주세요. 오류 신고 시 iPhone 모델, iOS 버전, 앱 버전과 문제가 발생한 상황을 알려주시면 도움이 됩니다.</p><a href="mailto:eunseokthomas@gmail.com">eunseokthomas@gmail.com</a></section>
 </article>
 <article class="lang-panel" id="en" lang="en">
-<section class="hero"><div class="wrap hero-inner"><div class="hero-copy"><p class="product-name">1250</p><h1>An iPhone camera<br> by a photojournalist.</h1><p class="intro">Less blur. A quieter shutter.</p><a class="download" href="https://apps.apple.com/us/app/1-250/id6831978884">Download on the App Store <span aria-hidden="true">↗</span></a><p class="note">Free download · In-app purchases</p></div><div class="product"><img class="app-icon" src="./app-icon.png" alt="1250" width="1024" height="1024"></div></div></section>
+<section class="hero"><div class="wrap hero-inner"><div class="hero-copy"><p class="product-name">1250</p><h1><span class="headline-line">An iPhone camera</span> <span class="headline-line">by a photojournalist.</span></h1><p class="intro">Less blur. A quieter shutter.</p><a class="download" href="https://apps.apple.com/us/app/1-250/id6831978884">Download on the App Store <span aria-hidden="true">↗</span></a><p class="note">Free download · In-app purchases</p></div><div class="product"><img class="app-icon" src="./app-icon.png" alt="1250" width="1024" height="1024"></div></div></section>
 <section class="wrap details"><h2>From capture to delivery</h2><dl><div><dt>Shutter speed</dt><dd>Set a minimum shutter speed and let ISO adjust automatically.</dd></div><div><dt>Quiet shooting</dt><dd>Reduced shutter sound. Sound may vary by device and settings.</dd></div><div><dt>One-handed control</dt><dd>Adjust exposure, switch lenses and set white balance with one hand.</dd></div><div><dt>Editing and delivery</dt><dd>Color presets, editing, sharing, IPTC captions and FTP transfer.</dd></div></dl></section>
 <section class="about"><div class="wrap about-inner"><h2>About the developer</h2><p>I'm Eunseok Song, a photojournalist at The Dong-A Ilbo in South Korea. There were a few things I found lacking when shooting with an iPhone, so I wanted to build my own camera. I built this camera for my own use, from family life to assignments in the field.</p></div></section>
 <section class="wrap support" id="support-en"><h2>Support</h2><p>For questions or bug reports, please email me. Include your iPhone model, iOS version, app version and the circumstances of the issue.</p><a href="mailto:eunseokthomas@gmail.com">eunseokthomas@gmail.com</a></section>
 </article>
 <article class="lang-panel" id="ja" lang="ja">
-<section class="hero"><div class="wrap hero-inner"><div class="hero-copy"><p class="product-name">1250</p><h1>写真記者が作った<br> iPhoneカメラ。</h1><p class="intro">ブレを抑えて、シャッター音は静かに。</p><a class="download" href="https://apps.apple.com/jp/app/1-250/id6831978884">App Storeでダウンロード <span aria-hidden="true">↗</span></a><p class="note">無料ダウンロード · アプリ内課金あり</p></div><div class="product"><img class="app-icon" src="./app-icon.png" alt="1250" width="1024" height="1024"></div></div></section>
+<section class="hero"><div class="wrap hero-inner"><div class="hero-copy"><p class="product-name">1250</p><h1><span class="headline-line">写真記者が作った</span> <span class="headline-line">iPhoneカメラ。</span></h1><p class="intro">ブレを抑えて、シャッター音は静かに。</p><a class="download" href="https://apps.apple.com/jp/app/1-250/id6831978884">App Storeでダウンロード <span aria-hidden="true">↗</span></a><p class="note">無料ダウンロード · アプリ内課金あり</p></div><div class="product"><img class="app-icon" src="./app-icon.png" alt="1250" width="1024" height="1024"></div></div></section>
 <section class="wrap details"><h2>撮影から送稿まで</h2><dl><div><dt>シャッタースピード</dt><dd>シャッタースピードの下限を設定し、ISO感度は自動調整。</dd></div><div><dt>静かな撮影</dt><dd>シャッター音を抑えています。撮影音は端末や設定によって異なります。</dd></div><div><dt>片手操作</dt><dd>露出補正、レンズ切り替え、ホワイトバランスなどを片手で。</dd></div><div><dt>編集と送稿</dt><dd>カラープリセット、写真編集、共有、IPTCキャプション、FTP転送。</dd></div></dl></section>
 <section class="about"><div class="wrap about-inner"><h2>開発者について</h2><p>韓国の日刊紙・東亜日報の写真記者、ソン・ウンソクです。iPhoneで撮影するときに物足りなさを感じることがあり、自分でカメラを作ってみたいと思いました。子どもたちの日常から取材現場まで、自分が使うために作ったカメラです。</p></div></section>
 <section class="wrap support" id="support-ja"><h2>サポート</h2><p>ご質問や不具合のご報告はメールでお問い合わせください。不具合の場合はiPhoneの機種、iOSのバージョン、アプリのバージョン、発生状況をお知らせください。</p><a href="mailto:eunseokthomas@gmail.com">eunseokthomas@gmail.com</a></section>
