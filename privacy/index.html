@@ -87,8 +87,11 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
   .policy-section { padding: 26px 0; }
   h2 { font-size: 19px; margin-bottom: 14px; line-height: 1.45; }
   h3 { font-size: 16px; margin-top: 24px; }
-  p { margin-bottom: 13px; }
-  ul { padding-inline-start: 1.1em; margin-bottom: 16px; }
+  p { margin-bottom: 18px; line-height: 1.9; }
+  .lead { line-height: 1.9; }
+  .sentence { display: block; }
+  .sentence + .sentence { margin-top: .62em; }
+  ul { padding-inline-start: 1.1em; margin-bottom: 18px; }
   li { margin-bottom: 8px; }
   .note { font-size: 14px; }
   footer { padding-block: 16px max(16px, env(safe-area-inset-bottom)); }
@@ -127,12 +130,12 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
   <h1>개인정보 처리방침</h1>
   <p class="effective">시행일 · 2026년 12월 8일</p>
  </div>
- <p class="lead">1250은 사진 촬영·편집·저장, QR 코드 인식, 사진 공유와 FTP/FTPS 전송을 제공하는 iOS 앱입니다. 사진과 QR 코드 인식 내용은 기본적으로 이용자의 기기에서 처리합니다. 앱 운영자는 사진이나 QR 코드 내용을 자체 서버에 수집하거나 보관하지 않습니다. 다만 광고와 인앱 결제 등 외부 서비스를 이용할 때에는 해당 서비스 제공자가 필요한 정보를 별도로 처리할 수 있습니다.</p>
+ <p class="lead"><span class="sentence">1250은 사진 촬영·편집·저장, QR 코드 인식, 사진 공유와 FTP/FTPS 전송을 제공하는 iOS 앱입니다.</span> <span class="sentence">사진과 QR 코드 인식 내용은 기본적으로 이용자의 기기에서 처리합니다.</span> <span class="sentence">앱 운영자는 사진이나 QR 코드 내용을 자체 서버에 수집하거나 보관하지 않습니다.</span> <span class="sentence">다만 광고와 인앱 결제 등 외부 서비스를 이용할 때에는 해당 서비스 제공자가 필요한 정보를 별도로 처리할 수 있습니다.</span></p>
  <div class="policy">
   <section class="policy-section">
    <h2><span class="section-number">1.</span><span>기본 원칙</span></h2>
-   <p>앱은 회원가입이나 별도 계정 없이 사용할 수 있습니다. 카메라 촬영, 사진 편집, QR 코드 인식 및 앱 설정은 기본적으로 기기 안에서 처리됩니다.</p>
-   <p>앱 운영자는 이용자의 사진이나 QR 코드 인식 결과를 저장하기 위한 중앙 서버를 운영하지 않습니다. 이용자가 직접 FTP/FTPS 전송을 실행한 경우에만 선택한 사진과 관련 파일이 이용자가 지정한 서버로 전송됩니다.</p>
+   <p><span class="sentence">앱은 회원가입이나 별도 계정 없이 사용할 수 있습니다.</span> <span class="sentence">카메라 촬영, 사진 편집, QR 코드 인식 및 앱 설정은 기본적으로 기기 안에서 처리됩니다.</span></p>
+   <p><span class="sentence">앱 운영자는 이용자의 사진이나 QR 코드 인식 결과를 저장하기 위한 중앙 서버를 운영하지 않습니다.</span> <span class="sentence">이용자가 직접 FTP/FTPS 전송을 실행한 경우에만 선택한 사진과 관련 파일이 이용자가 지정한 서버로 전송됩니다.</span></p>
   </section>
   <section class="policy-section">
    <h2><span class="section-number">2.</span><span>처리하는 정보와 이용 목적</span></h2>
@@ -141,18 +144,18 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
     <li>iOS에서 허용한 권한 범위 안에서 카메라와 사진 보관함에 접근합니다.</li>
     <li>촬영하거나 이용자가 선택한 사진은 기기에서 처리·편집되며, 이용자의 선택에 따라 사진 보관함에 저장되거나 다른 앱으로 공유됩니다.</li>
     <li>사진 파일에는 촬영 시각, 카메라 정보, GPS 위치 등 EXIF 메타데이터와 이용자가 입력한 IPTC 캡션·키워드 등이 포함될 수 있습니다.</li>
-    <li>앱 운영자는 사진을 자체 서버로 전송하거나 별도로 보관하지 않습니다. 단, 이용자가 FTP/FTPS 전송을 선택하면 사진과 파일에 포함된 메타데이터가 지정한 서버로 전송됩니다.</li>
+    <li><span class="sentence">앱 운영자는 사진을 자체 서버로 전송하거나 별도로 보관하지 않습니다.</span> <span class="sentence">단, 이용자가 FTP/FTPS 전송을 선택하면 사진과 파일에 포함된 메타데이터가 지정한 서버로 전송됩니다.</span></li>
    </ul>
    <h3>QR 코드 인식 정보</h3>
    <ul>
-    <li>QR 코드 인식 과정에서 카메라 영상과 QR 코드에 담긴 문자열을 기기에서 읽고 분류합니다. 인식만으로 링크 접속, 전화, 메시지 발송, 연락처 저장 또는 Wi-Fi 연결이 자동 실행되지는 않습니다.</li>
+    <li><span class="sentence">QR 코드 인식 과정에서 카메라 영상과 QR 코드에 담긴 문자열을 기기에서 읽고 분류합니다.</span> <span class="sentence">인식만으로 링크 접속, 전화, 메시지 발송, 연락처 저장 또는 Wi-Fi 연결이 자동 실행되지는 않습니다.</span></li>
     <li>QR 코드에는 웹 주소, 전화번호, 이메일 주소, Wi-Fi 접속 정보, 연락처, 일정, 위치, 일반 텍스트 또는 패스키 로그인 정보 등이 포함될 수 있습니다.</li>
-    <li>인식된 내용은 앱 운영자의 서버로 자동 전송되지 않습니다. 이용자가 결과를 눌러 동작을 선택하면 해당 정보가 iOS 또는 이용자가 선택한 외부 앱·서비스로 전달될 수 있습니다. 패스키 인증은 iOS와 해당 서비스의 절차에 따라 진행됩니다.</li>
+    <li><span class="sentence">인식된 내용은 앱 운영자의 서버로 자동 전송되지 않습니다.</span> <span class="sentence">이용자가 결과를 눌러 동작을 선택하면 해당 정보가 iOS 또는 이용자가 선택한 외부 앱·서비스로 전달될 수 있습니다.</span> <span class="sentence">패스키 인증은 iOS와 해당 서비스의 절차에 따라 진행됩니다.</span></li>
    </ul>
    <h3>앱 설정 및 FTP/FTPS 연결 정보</h3>
    <ul>
     <li>촬영 설정, 사용 모드, 캡션과 전송 프로필 등 앱 기능에 필요한 설정이 기기에 저장될 수 있습니다.</li>
-    <li>FTP/FTPS 서버 주소와 계정 등 연결 정보는 앱에 저장될 수 있으며, 비밀번호는 iOS 키체인에 저장됩니다. 전송 프로필을 앱에서 삭제하면 해당 프로필의 저장된 비밀번호도 삭제됩니다.</li>
+    <li><span class="sentence">FTP/FTPS 서버 주소와 계정 등 연결 정보는 앱에 저장될 수 있으며, 비밀번호는 iOS 키체인에 저장됩니다.</span> <span class="sentence">전송 프로필을 앱에서 삭제하면 해당 프로필의 저장된 비밀번호도 삭제됩니다.</span></li>
    </ul>
    <h3>진단 및 기록 정보</h3>
    <ul>
@@ -160,10 +163,10 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
     <li>진단 로그와 전송 기록은 기기에 저장되며, 이용자가 앱에서 직접 내보내거나 공유하지 않는 한 앱 운영자에게 자동 전송되지 않습니다.</li>
    </ul>
    <h3>광고 정보</h3>
-   <p>앱은 Google Mobile Ads SDK(AdMob)와 Google의 동의 관리 기능을 사용합니다. 광고 제공·측정 및 부정행위 방지를 위해 Google이 IP 주소, 기기 또는 광고 식별자, 광고 노출·상호작용 정보, 앱 상호작용, 성능 및 진단 정보 등을 수집·처리할 수 있습니다. IP 주소 등을 통해 대략적인 위치가 추정될 수 있습니다.</p>
-   <p>광고 개인화 및 관련 정보 처리는 이용자의 동의, 지역별 법적 요건과 기기 설정에 따라 달라질 수 있습니다. 광고 제거 상품이 활성화된 경우 앱은 광고를 요청하지 않습니다.</p>
+   <p><span class="sentence">앱은 Google Mobile Ads SDK(AdMob)와 Google의 동의 관리 기능을 사용합니다.</span> <span class="sentence">광고 제공·측정 및 부정행위 방지를 위해 Google이 IP 주소, 기기 또는 광고 식별자, 광고 노출·상호작용 정보, 앱 상호작용, 성능 및 진단 정보 등을 수집·처리할 수 있습니다.</span> <span class="sentence">IP 주소 등을 통해 대략적인 위치가 추정될 수 있습니다.</span></p>
+   <p><span class="sentence">광고 개인화 및 관련 정보 처리는 이용자의 동의, 지역별 법적 요건과 기기 설정에 따라 달라질 수 있습니다.</span> <span class="sentence">광고 제거 상품이 활성화된 경우 앱은 광고를 요청하지 않습니다.</span></p>
    <h3>인앱 결제 정보</h3>
-   <p>광고 제거 상품은 Apple StoreKit을 통해 제공됩니다. 결제 처리와 환불은 Apple이 담당하며, 앱은 구매 상태와 이용 권한을 확인합니다. 앱 운영자는 신용카드 번호 등 결제수단 정보를 직접 수집하거나 저장하지 않습니다.</p>
+   <p><span class="sentence">광고 제거 상품은 Apple StoreKit을 통해 제공됩니다.</span> <span class="sentence">결제 처리와 환불은 Apple이 담당하며, 앱은 구매 상태와 이용 권한을 확인합니다.</span> <span class="sentence">앱 운영자는 신용카드 번호 등 결제수단 정보를 직접 수집하거나 저장하지 않습니다.</span></p>
   </section>
   <section class="policy-section">
    <h2><span class="section-number">3.</span><span>정보 처리 목적</span></h2>
@@ -182,18 +185,18 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
     <li><strong>Apple Inc.</strong> — App Store 배포, StoreKit 결제·구매 확인 및 이용자가 선택한 iOS 시스템 기능 제공</li>
     <li><strong>이용자가 지정한 FTP/FTPS 서버</strong> — 이용자가 전송을 실행한 사진과 관련 메타데이터 수신</li>
    </ul>
-   <p>외부 서비스로 전달된 정보는 각 서비스 제공자 또는 서버 운영자의 개인정보 처리방침과 보관 정책에 따라 처리됩니다. 앱 운영자는 이용자의 개인정보를 판매하지 않습니다.</p>
+   <p><span class="sentence">외부 서비스로 전달된 정보는 각 서비스 제공자 또는 서버 운영자의 개인정보 처리방침과 보관 정책에 따라 처리됩니다.</span> <span class="sentence">앱 운영자는 이용자의 개인정보를 판매하지 않습니다.</span></p>
    <p class="note">관련 정책: <a class="external" href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침 ↗</a><a class="external" href="https://developers.google.com/admob/ios/privacy/data-disclosure" target="_blank" rel="noopener noreferrer">Google Mobile Ads SDK 데이터 공개 안내 ↗</a><a class="external" href="https://www.apple.com/legal/privacy/ko/" target="_blank" rel="noopener noreferrer">Apple 개인정보 처리방침 ↗</a></p>
   </section>
   <section class="policy-section">
    <h2><span class="section-number">5.</span><span>국외 처리</span></h2>
-   <p>Google 및 Apple 서비스를 이용하는 과정에서 관련 정보가 대한민국 외 지역의 서버에서 처리·보관될 수 있습니다. 처리 국가, 정보 항목과 보유 기간은 각 서비스의 구성 및 정책에 따라 달라집니다. 이용자가 지정한 FTP/FTPS 서버의 위치는 해당 서버의 운영 환경에 따릅니다.</p>
+   <p><span class="sentence">Google 및 Apple 서비스를 이용하는 과정에서 관련 정보가 대한민국 외 지역의 서버에서 처리·보관될 수 있습니다.</span> <span class="sentence">처리 국가, 정보 항목과 보유 기간은 각 서비스의 구성 및 정책에 따라 달라집니다.</span> <span class="sentence">이용자가 지정한 FTP/FTPS 서버의 위치는 해당 서버의 운영 환경에 따릅니다.</span></p>
   </section>
   <section class="policy-section">
    <h2><span class="section-number">6.</span><span>보관 및 파기</span></h2>
    <ul>
-    <li>촬영 사진과 편집 결과물은 이용자의 기기 및 사진 보관함에 저장됩니다. 앱 운영자는 이를 별도 서버에 보관하지 않습니다.</li>
-    <li>앱 설정, 전송 프로필 및 진단 로그는 기능 제공과 오류 확인에 필요한 범위에서 기기에 저장됩니다. 이용자는 앱에서 제공하는 삭제 기능을 통해 전송 프로필과 진단 로그 등을 관리할 수 있습니다.</li>
+    <li><span class="sentence">촬영 사진과 편집 결과물은 이용자의 기기 및 사진 보관함에 저장됩니다.</span> <span class="sentence">앱 운영자는 이를 별도 서버에 보관하지 않습니다.</span></li>
+    <li><span class="sentence">앱 설정, 전송 프로필 및 진단 로그는 기능 제공과 오류 확인에 필요한 범위에서 기기에 저장됩니다.</span> <span class="sentence">이용자는 앱에서 제공하는 삭제 기능을 통해 전송 프로필과 진단 로그 등을 관리할 수 있습니다.</span></li>
     <li>전송을 위해 생성된 임시 파일은 앱의 작업·정리 절차에 따라 삭제됩니다.</li>
     <li>FTP/FTPS 서버로 전송한 파일의 보관 기간과 삭제 방법은 해당 서버 운영자가 정합니다.</li>
     <li>광고 및 결제 관련 정보는 Google과 Apple의 관련 정책 및 보유 기준에 따릅니다.</li>
@@ -201,17 +204,17 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
   </section>
   <section class="policy-section">
    <h2><span class="section-number">7.</span><span>안전성 확보 및 전송 보안</span></h2>
-   <p>앱은 iOS가 제공하는 데이터 보호 기능을 활용합니다. FTPS 연결은 TLS를 통해 전송 구간을 암호화하지만, 일반 FTP 연결은 암호화되지 않을 수 있습니다. 이용자는 서버 주소와 연결 방식을 확인하고 가능한 경우 FTPS 등 안전한 전송 방식을 선택해야 합니다.</p>
+   <p><span class="sentence">앱은 iOS가 제공하는 데이터 보호 기능을 활용합니다.</span> <span class="sentence">FTPS 연결은 TLS를 통해 전송 구간을 암호화하지만, 일반 FTP 연결은 암호화되지 않을 수 있습니다.</span> <span class="sentence">이용자는 서버 주소와 연결 방식을 확인하고 가능한 경우 FTPS 등 안전한 전송 방식을 선택해야 합니다.</span></p>
   </section>
   <section class="policy-section">
    <h2><span class="section-number">8.</span><span>이용자의 선택과 권리</span></h2>
    <ul>
     <li>카메라 및 사진 보관함 접근 권한은 iOS 설정에서 변경할 수 있습니다.</li>
-    <li>전송 프로필, 저장된 연결 정보 및 진단 로그는 앱에서 확인·삭제할 수 있습니다. 전송 프로필을 삭제하면 해당 프로필의 비밀번호도 키체인에서 삭제됩니다.</li>
-    <li>광고 관련 동의 및 개인정보 선택 항목은 앱에서 제공하는 개인정보 설정 기능을 통해 변경할 수 있습니다. 제공 여부는 지역 및 적용 요건에 따라 달라질 수 있습니다.</li>
+    <li><span class="sentence">전송 프로필, 저장된 연결 정보 및 진단 로그는 앱에서 확인·삭제할 수 있습니다.</span> <span class="sentence">전송 프로필을 삭제하면 해당 프로필의 비밀번호도 키체인에서 삭제됩니다.</span></li>
+    <li><span class="sentence">광고 관련 동의 및 개인정보 선택 항목은 앱에서 제공하는 개인정보 설정 기능을 통해 변경할 수 있습니다.</span> <span class="sentence">제공 여부는 지역 및 적용 요건에 따라 달라질 수 있습니다.</span></li>
     <li>Google 또는 Apple이 직접 처리하는 정보에 관한 열람·삭제 등 요청은 각 사업자의 개인정보 보호 절차를 통해 진행할 수 있습니다.</li>
    </ul>
-   <p>앱의 개인정보 처리에 관한 문의나 요청은 아래 이메일로 연락해 주세요. 이용자가 이메일로 문의하는 경우 발신 이메일 주소와 메시지·첨부파일에 포함된 정보는 문의 답변과 지원을 위해 처리될 수 있습니다.</p>
+   <p><span class="sentence">앱의 개인정보 처리에 관한 문의나 요청은 아래 이메일로 연락해 주세요.</span> <span class="sentence">이용자가 이메일로 문의하는 경우 발신 이메일 주소와 메시지·첨부파일에 포함된 정보는 문의 답변과 지원을 위해 처리될 수 있습니다.</span></p>
   </section>
   <section class="policy-section">
    <h2><span class="section-number">9.</span><span>아동의 개인정보</span></h2>
@@ -219,7 +222,7 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
   </section>
   <section class="policy-section">
    <h2><span class="section-number">10.</span><span>방침 변경</span></h2>
-   <p>앱 기능, 외부 서비스 또는 관련 법령이 변경되면 본 방침을 수정할 수 있습니다. 변경된 내용과 시행일은 이 페이지에 게시합니다.</p>
+   <p><span class="sentence">앱 기능, 외부 서비스 또는 관련 법령이 변경되면 본 방침을 수정할 수 있습니다.</span> <span class="sentence">변경된 내용과 시행일은 이 페이지에 게시합니다.</span></p>
   </section>
   <section class="policy-section">
    <h2><span class="section-number">11.</span><span>문의</span></h2>
@@ -235,12 +238,12 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
   <h1>Privacy Policy</h1>
   <p class="effective">Effective date · December 8, 2026</p>
  </div>
- <p class="lead">1250 is an iOS app for taking and editing photos, saving and sharing images, scanning QR codes, and transferring photos through FTP/FTPS. Photos and QR code contents are processed on your device by default. The app operator does not collect or store photos or QR scan results on its own servers. Third-party providers may separately process information when you use advertising, in-app purchases, or other external services.</p>
+ <p class="lead"><span class="sentence">1250 is an iOS app for taking and editing photos, saving and sharing images, scanning QR codes, and transferring photos through FTP/FTPS.</span> <span class="sentence">Photos and QR code contents are processed on your device by default.</span> <span class="sentence">The app operator does not collect or store photos or QR scan results on its own servers.</span> <span class="sentence">Third-party providers may separately process information when you use advertising, in-app purchases, or other external services.</span></p>
  <div class="policy">
   <section class="policy-section">
    <h2><span class="section-number">1.</span><span>Basic Principles</span></h2>
-   <p>You can use the App without creating an account. Camera capture, photo editing, QR code recognition, and app settings are processed on your device by default.</p>
-   <p>The App operator does not operate a central server for storing your photos or QR scan results. Photos and related files are sent to a server you specify only when you initiate an FTP/FTPS transfer.</p>
+   <p><span class="sentence">You can use the App without creating an account.</span> <span class="sentence">Camera capture, photo editing, QR code recognition, and app settings are processed on your device by default.</span></p>
+   <p><span class="sentence">The App operator does not operate a central server for storing your photos or QR scan results.</span> <span class="sentence">Photos and related files are sent to a server you specify only when you initiate an FTP/FTPS transfer.</span></p>
   </section>
   <section class="policy-section">
    <h2><span class="section-number">2.</span><span>Information Processed and Purposes</span></h2>
@@ -249,29 +252,29 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
     <li>The App accesses the camera and photo library only within the permissions you grant through iOS.</li>
     <li>Photos you capture or select are processed and edited on your device, then saved to your photo library or shared with another app at your direction.</li>
     <li>Photo files may contain EXIF metadata such as capture time, camera information, and GPS location, as well as IPTC captions or keywords you enter.</li>
-    <li>The App operator does not upload or store your photos on its own servers. If you initiate an FTP/FTPS transfer, the selected photos and embedded metadata are sent to the server you specify.</li>
+    <li><span class="sentence">The App operator does not upload or store your photos on its own servers.</span> <span class="sentence">If you initiate an FTP/FTPS transfer, the selected photos and embedded metadata are sent to the server you specify.</span></li>
    </ul>
    <h3>QR Code Information</h3>
    <ul>
-    <li>During QR recognition, the camera feed and encoded text are read and interpreted on your device. Detection alone does not automatically open a link, place a call, send a message, save a contact, or connect to Wi-Fi.</li>
+    <li><span class="sentence">During QR recognition, the camera feed and encoded text are read and interpreted on your device.</span> <span class="sentence">Detection alone does not automatically open a link, place a call, send a message, save a contact, or connect to Wi-Fi.</span></li>
     <li>QR codes may contain URLs, phone numbers, email addresses, Wi-Fi credentials, contact details, calendar events, location information, plain text, or passkey sign-in information.</li>
-    <li>Recognized contents are not automatically sent to the App operator's servers. If you tap a result to take an action, the relevant information may be passed to iOS or to an external app or service you choose. Passkey authentication is handled through iOS and the relevant service.</li>
+    <li><span class="sentence">Recognized contents are not automatically sent to the App operator's servers.</span> <span class="sentence">If you tap a result to take an action, the relevant information may be passed to iOS or to an external app or service you choose.</span> <span class="sentence">Passkey authentication is handled through iOS and the relevant service.</span></li>
    </ul>
    <h3>App Settings and FTP/FTPS Connection Information</h3>
    <ul>
     <li>Settings needed to operate the App, such as camera preferences, usage mode, captions, and transfer profiles, may be stored on your device.</li>
-    <li>FTP/FTPS connection details, such as server addresses and account names, may be stored in the App. Passwords are stored in the iOS Keychain. Deleting a transfer profile in the App also deletes its saved password.</li>
+    <li><span class="sentence">FTP/FTPS connection details, such as server addresses and account names, may be stored in the App.</span> <span class="sentence">Passwords are stored in the iOS Keychain.</span> <span class="sentence">Deleting a transfer profile in the App also deletes its saved password.</span></li>
    </ul>
    <h3>Diagnostics and Activity Records</h3>
    <ul>
     <li>For troubleshooting and stability improvements, diagnostic logs may record your device model, iOS version, app version, capture/edit/transfer status, error information, and related timestamps.</li>
-    <li>Diagnostic logs and transfer records are stored on your device. They are not automatically sent to the App operator unless you choose to export or share them.</li>
+    <li><span class="sentence">Diagnostic logs and transfer records are stored on your device.</span> <span class="sentence">They are not automatically sent to the App operator unless you choose to export or share them.</span></li>
    </ul>
    <h3>Advertising Information</h3>
-   <p>The App uses Google Mobile Ads SDK (AdMob) and Google's consent-management features. For ad delivery, measurement, and fraud prevention, Google may collect and process information such as IP address, device or advertising identifiers, ad impressions and interactions, app interactions, performance data, and diagnostics. Approximate location may be inferred from an IP address or other signals.</p>
-   <p>Personalized advertising and related data processing may depend on your consent, regional legal requirements, and device settings. When the ad-removal purchase is active, the App does not request ads.</p>
+   <p><span class="sentence">The App uses Google Mobile Ads SDK (AdMob) and Google's consent-management features.</span> <span class="sentence">For ad delivery, measurement, and fraud prevention, Google may collect and process information such as IP address, device or advertising identifiers, ad impressions and interactions, app interactions, performance data, and diagnostics.</span> <span class="sentence">Approximate location may be inferred from an IP address or other signals.</span></p>
+   <p><span class="sentence">Personalized advertising and related data processing may depend on your consent, regional legal requirements, and device settings.</span> <span class="sentence">When the ad-removal purchase is active, the App does not request ads.</span></p>
    <h3>In-App Purchase Information</h3>
-   <p>The ad-removal product is provided through Apple StoreKit. Apple handles payment processing and refunds, while the App verifies purchase status and entitlement. The App operator does not directly collect or store credit card numbers or other payment method details.</p>
+   <p><span class="sentence">The ad-removal product is provided through Apple StoreKit.</span> <span class="sentence">Apple handles payment processing and refunds, while the App verifies purchase status and entitlement.</span> <span class="sentence">The App operator does not directly collect or store credit card numbers or other payment method details.</span></p>
   </section>
   <section class="policy-section">
    <h2><span class="section-number">3.</span><span>Purposes of Processing</span></h2>
@@ -290,18 +293,18 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
     <li><strong>Apple Inc.</strong> — App Store distribution, StoreKit payments and purchase verification, and iOS system features you choose to use</li>
     <li><strong>FTP/FTPS servers you specify</strong> — Receive photos and related metadata when you initiate a transfer</li>
    </ul>
-   <p>Information sent to an external service is handled under that provider's or server operator's privacy and retention policies. The App operator does not sell your personal information.</p>
+   <p><span class="sentence">Information sent to an external service is handled under that provider's or server operator's privacy and retention policies.</span> <span class="sentence">The App operator does not sell your personal information.</span></p>
    <p class="note">Related policies: <a class="external" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy ↗</a><a class="external" href="https://developers.google.com/admob/ios/privacy/data-disclosure" target="_blank" rel="noopener noreferrer">Google Mobile Ads SDK data disclosure ↗</a><a class="external" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy ↗</a></p>
   </section>
   <section class="policy-section">
    <h2><span class="section-number">5.</span><span>International Processing</span></h2>
-   <p>When Google and Apple services are used, information may be processed or stored on servers outside the Republic of Korea. The countries, information categories, and retention periods depend on each provider's services and policies. The location of an FTP/FTPS server is determined by the server you choose.</p>
+   <p><span class="sentence">When Google and Apple services are used, information may be processed or stored on servers outside the Republic of Korea.</span> <span class="sentence">The countries, information categories, and retention periods depend on each provider's services and policies.</span> <span class="sentence">The location of an FTP/FTPS server is determined by the server you choose.</span></p>
   </section>
   <section class="policy-section">
    <h2><span class="section-number">6.</span><span>Data Retention and Deletion</span></h2>
    <ul>
-    <li>Photos and edited images are stored on your device and in your photo library. The App operator does not store them on a separate server.</li>
-    <li>App settings, transfer profiles, and diagnostic logs are stored on your device as needed to provide features and troubleshoot issues. You can use the App's deletion controls to manage transfer profiles and diagnostic logs.</li>
+    <li><span class="sentence">Photos and edited images are stored on your device and in your photo library.</span> <span class="sentence">The App operator does not store them on a separate server.</span></li>
+    <li><span class="sentence">App settings, transfer profiles, and diagnostic logs are stored on your device as needed to provide features and troubleshoot issues.</span> <span class="sentence">You can use the App's deletion controls to manage transfer profiles and diagnostic logs.</span></li>
     <li>Temporary files created for transfers are deleted through the App's task and cleanup processes.</li>
     <li>Retention and deletion of files sent to an FTP/FTPS server are determined by that server's operator.</li>
     <li>Advertising and purchase-related information is retained under Google's and Apple's applicable policies.</li>
@@ -309,17 +312,17 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
   </section>
   <section class="policy-section">
    <h2><span class="section-number">7.</span><span>Security and Transfer Protection</span></h2>
-   <p>The App uses data protection features provided by iOS. FTPS encrypts data in transit using TLS, while standard FTP connections may not be encrypted. Please verify the server address and connection method, and choose a secure transfer method such as FTPS when available.</p>
+   <p><span class="sentence">The App uses data protection features provided by iOS.</span> <span class="sentence">FTPS encrypts data in transit using TLS, while standard FTP connections may not be encrypted.</span> <span class="sentence">Please verify the server address and connection method, and choose a secure transfer method such as FTPS when available.</span></p>
   </section>
   <section class="policy-section">
    <h2><span class="section-number">8.</span><span>Your Choices and Rights</span></h2>
    <ul>
     <li>You can change camera and photo library permissions in iOS Settings.</li>
-    <li>You can review and delete transfer profiles, saved connection information, and diagnostic logs in the App. Deleting a transfer profile also deletes its saved password from the Keychain.</li>
+    <li><span class="sentence">You can review and delete transfer profiles, saved connection information, and diagnostic logs in the App.</span> <span class="sentence">Deleting a transfer profile also deletes its saved password from the Keychain.</span></li>
     <li>Advertising consent and privacy choices may be changed through the privacy settings provided in the App, where available and applicable.</li>
     <li>Requests concerning information processed directly by Google or Apple, including access or deletion requests, should be submitted through their respective privacy procedures.</li>
    </ul>
-   <p>For questions or requests about the App's privacy practices, contact us by email. If you email us, your email address and any information in your message or attachments may be processed to respond to your inquiry and provide support.</p>
+   <p><span class="sentence">For questions or requests about the App's privacy practices, contact us by email.</span> <span class="sentence">If you email us, your email address and any information in your message or attachments may be processed to respond to your inquiry and provide support.</span></p>
   </section>
   <section class="policy-section">
    <h2><span class="section-number">9.</span><span>Children's Privacy</span></h2>
@@ -327,7 +330,7 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
   </section>
   <section class="policy-section">
    <h2><span class="section-number">10.</span><span>Changes to This Policy</span></h2>
-   <p>This Policy may be updated when app features, third-party services, or applicable laws change. Updates and their effective dates will be posted on this page.</p>
+   <p><span class="sentence">This Policy may be updated when app features, third-party services, or applicable laws change.</span> <span class="sentence">Updates and their effective dates will be posted on this page.</span></p>
   </section>
   <section class="policy-section">
    <h2><span class="section-number">11.</span><span>Contact</span></h2>
