@@ -10,59 +10,103 @@
 <title>1250 — 개인정보 처리방침</title>
 <link rel="icon" type="image/png" href="../app-icon.png">
 <style>
-:root{color-scheme:light;--black:#181818;--paper:#fafaf9;--ink:#181818;--muted:#5b5d61;--rule:#dedfe1;--gutter:clamp(22px,5vw,64px)}
-*{box-sizing:border-box}
-html{scroll-padding-top:24px}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 -apple-system,BlinkMacSystemFont,"Helvetica Neue","Apple SD Gothic Neo","Hiragino Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
-a{color:inherit;text-underline-offset:4px}
-a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
-.wrap{width:min(calc(100% - var(--gutter)*2),900px);margin-inline:auto}
-header{background:var(--black);color:#fff}
-header .wrap{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{font-size:25px;font-weight:750;letter-spacing:-.055em;text-decoration:none;line-height:1;font-variant-numeric:lining-nums tabular-nums}
-.nav{display:flex;align-items:center;gap:22px;font-size:13px;font-weight:550;white-space:nowrap}
-.nav a{color:#bdbdbd;text-decoration:none;padding:10px 0;border-bottom:1px solid transparent}
-.nav a[aria-current=true],.nav a:hover{color:#fff}
-.nav a[aria-current=true]{border-bottom-color:#fff}
-main{padding-block:clamp(48px,7vw,76px) 72px}
-.page-head{padding-bottom:30px;border-bottom:1px solid var(--rule)}
-.eyebrow{margin:0 0 12px;color:var(--muted);font-size:13px;font-weight:650;letter-spacing:.02em}
-h1{margin:0;font-size:clamp(32px,4.5vw,46px);line-height:1.25;letter-spacing:-.045em;font-weight:740}
-.effective{margin-top:14px;color:var(--muted);font-size:13px}
-.lead{margin:26px 0 0;padding:20px 22px;background:#f0f0ee;border-radius:8px;color:#383a3e;font-size:15px;line-height:1.85}
-.policy{padding-top:10px}
-.policy-section{padding:30px 0;border-bottom:1px solid var(--rule)}
-h2{margin:0 0 14px;font-size:21px;line-height:1.4;letter-spacing:-.025em;font-weight:720}
-h3{margin:22px 0 7px;font-size:16px;line-height:1.5;font-weight:700}
-p{margin:0 0 12px}
-p:last-child{margin-bottom:0}
-ul{margin:8px 0 14px;padding-left:22px}
-li{padding-left:3px;margin:5px 0}
-.note{color:var(--muted);font-size:14px}
-.external{display:inline-block;margin:3px 12px 3px 0;font-size:14px}
-.contact{font-weight:650;overflow-wrap:anywhere}
-footer{border-top:1px solid var(--rule);color:var(--muted);font-size:12px;padding-block:20px}
-.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.footer-links{display:flex;align-items:center;gap:18px}
-.footer-links a{text-decoration:none}
-.lang-panel[hidden]{display:none}
-.lang-panel[lang=en]{word-break:normal;overflow-wrap:break-word}
-.lang-panel[lang=en] h1{letter-spacing:-.04em}
-.lang-panel[lang=en] h2{letter-spacing:-.02em}
-@media(max-width:700px){
- :root{--gutter:clamp(20px,6vw,36px)}
- header .wrap{min-height:58px}
- .nav{gap:18px}
- main{padding-block:38px 48px}
- .page-head{padding-bottom:24px}
- .lead{padding:16px 17px;margin-top:20px}
- .policy-section{padding:24px 0}
- h2{font-size:19px}
- h3{font-size:15px}
- body{font-size:15px;line-height:1.8}
- .note{font-size:13px}
- footer{padding-block:14px max(14px,env(safe-area-inset-bottom))}
- .footer-links{gap:14px}
+:root {
+  color-scheme: light;
+  --black: #181818;
+  --paper: #fafaf9;
+  --ink: #181818;
+  --muted: #54565a;
+  --rule: #d6d7d9;
+  --gutter: clamp(24px, 5vw, 64px);
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 24px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.8 -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Apple SD Gothic Neo", "Hiragino Sans", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.wrap { width: min(calc(100% - var(--gutter) * 2), 1040px); margin-inline: auto; }
+header { background: var(--black); color: #fff; }
+header .wrap { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { font-size: 25px; font-weight: 750; letter-spacing: -.055em; text-decoration: none; line-height: 1; font-variant-numeric: lining-nums tabular-nums; }
+.nav { display: flex; align-items: center; gap: 22px; font-size: 13px; font-weight: 550; white-space: nowrap; }
+.nav a { color: #bdbdbd; text-decoration: none; padding-block: 10px; border-bottom: 1px solid transparent; }
+.nav a[aria-current=true], .nav a:hover { color: #fff; }
+.nav a[aria-current=true] { border-bottom-color: #fff; }
+main.wrap { max-width: 744px; padding-block: clamp(56px, 8vw, 88px) 80px; }
+.page-head { padding-bottom: 28px; border-bottom: 1px solid var(--rule); }
+.eyebrow { margin: 0 0 12px; color: var(--muted); font-size: 12px; font-weight: 650; letter-spacing: .09em; line-height: 1.4; }
+h1 { margin: 0; font-size: clamp(32px, 4.5vw, 46px); line-height: 1.2; letter-spacing: -.045em; font-weight: 740; text-wrap: balance; }
+.effective { margin: 16px 0 0; color: var(--muted); font-size: 13px; line-height: 1.5; font-variant-numeric: tabular-nums; }
+.lead { margin: 26px 0 0; color: #404247; font-size: 17px; line-height: 1.85; padding-bottom: 30px; }
+.policy-section { padding: 32px 0; border-top: 1px solid var(--rule); }
+.policy-section:last-child { padding-bottom: 0; }
+h2 { display: grid; grid-template-columns: 1.65em minmax(0,1fr); align-items: baseline; gap: .35em; margin: 0 0 18px; font-size: 21px; line-height: 1.45; letter-spacing: -.03em; font-weight: 720; }
+.section-number { color: var(--muted); font-size: .88em; font-weight: 550; font-variant-numeric: tabular-nums; letter-spacing: 0; }
+h3 { margin: 28px 0 9px; font-size: 16px; line-height: 1.55; font-weight: 700; letter-spacing: -.015em; }
+h2 + h3 { margin-top: 0; }
+p { margin: 0 0 14px; }
+p:last-child, ul:last-child { margin-bottom: 0; }
+ul { margin: 8px 0 18px; padding-inline-start: 1.2em; }
+li { padding-inline-start: .15em; margin: 0 0 8px; }
+li:last-child { margin-bottom: 0; }
+li::marker { color: #727477; font-size: .8em; }
+strong { font-weight: 650; }
+.note { color: var(--muted); font-size: 14px; line-height: 1.7; }
+.external { display: block; width: fit-content; max-width: 100%; margin: 6px 0 0; overflow-wrap: anywhere; }
+.contact { font-weight: 650; overflow-wrap: anywhere; }
+footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px; padding-block: 22px; }
+.footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.footer-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.footer-links a { text-decoration: none; }
+.footer-links a:hover { text-decoration: underline; }
+.lang-panel[hidden] { display: none; }
+.lang-panel[lang=ko] { word-break: keep-all; overflow-wrap: break-word; letter-spacing: -.012em; }
+.lang-panel[lang=en] { word-break: normal; line-height: 1.75; }
+.lang-panel[lang=en] h1 { letter-spacing: -.04em; }
+.lang-panel[lang=en] h2 { letter-spacing: -.025em; }
+.lang-panel[lang=en] .lead { line-height: 1.75; }
+@media (max-width: 700px) {
+  :root { --gutter: clamp(20px, 6vw, 36px); }
+  header .wrap { min-height: 58px; gap: 12px; }
+  .brand { font-size: 24px; }
+  .nav { gap: 18px; }
+  .nav a { display: flex; align-items: center; min-height: 44px; }
+  main.wrap { padding-block: 36px 52px; }
+  .page-head { padding-bottom: 22px; }
+  h1 { font-size: clamp(29px, 7.8vw, 38px); }
+  .eyebrow { margin-bottom: 10px; }
+  .effective { margin-top: 12px; }
+  .lead { margin-top: 20px; padding-bottom: 25px; font-size: 16px; line-height: 1.8; }
+  .policy-section { padding: 26px 0; }
+  h2 { font-size: 19px; margin-bottom: 14px; line-height: 1.45; }
+  h3 { font-size: 16px; margin-top: 24px; }
+  p { margin-bottom: 13px; }
+  ul { padding-inline-start: 1.1em; margin-bottom: 16px; }
+  li { margin-bottom: 8px; }
+  .note { font-size: 14px; }
+  footer { padding-block: 16px max(16px, env(safe-area-inset-bottom)); }
+  .footer-links { gap: 14px; }
+  footer a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+@media print {
+  @page { margin: 18mm; }
+  body { background: white; color: #111; font-size: 10.5pt; line-height: 1.55; }
+  header, footer { display: none; }
+  main.wrap { width: 100%; max-width: none; padding: 0; }
+  h1 { font-size: 24pt; }
+  h2 { font-size: 14pt; }
+  h3 { font-size: 11pt; }
+  h1, h2, h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .policy-section { padding: 16px 0; }
+  .lead { font-size: 11pt; margin-top: 16px; padding-bottom: 16px; }
 }
 </style>
 </head>
@@ -86,12 +130,12 @@ footer{border-top:1px solid var(--rule);color:var(--muted);font-size:12px;paddin
  <p class="lead">1250은 사진 촬영·편집·저장, QR 코드 인식, 사진 공유와 FTP/FTPS 전송을 제공하는 iOS 앱입니다. 사진과 QR 코드 인식 내용은 기본적으로 이용자의 기기에서 처리합니다. 앱 운영자는 사진이나 QR 코드 내용을 자체 서버에 수집하거나 보관하지 않습니다. 다만 광고와 인앱 결제 등 외부 서비스를 이용할 때에는 해당 서비스 제공자가 필요한 정보를 별도로 처리할 수 있습니다.</p>
  <div class="policy">
   <section class="policy-section">
-   <h2>1. 기본 원칙</h2>
+   <h2><span class="section-number">1.</span><span>기본 원칙</span></h2>
    <p>앱은 회원가입이나 별도 계정 없이 사용할 수 있습니다. 카메라 촬영, 사진 편집, QR 코드 인식 및 앱 설정은 기본적으로 기기 안에서 처리됩니다.</p>
    <p>앱 운영자는 이용자의 사진이나 QR 코드 인식 결과를 저장하기 위한 중앙 서버를 운영하지 않습니다. 이용자가 직접 FTP/FTPS 전송을 실행한 경우에만 선택한 사진과 관련 파일이 이용자가 지정한 서버로 전송됩니다.</p>
   </section>
   <section class="policy-section">
-   <h2>2. 처리하는 정보와 이용 목적</h2>
+   <h2><span class="section-number">2.</span><span>처리하는 정보와 이용 목적</span></h2>
    <h3>카메라 및 사진 정보</h3>
    <ul>
     <li>iOS에서 허용한 권한 범위 안에서 카메라와 사진 보관함에 접근합니다.</li>
@@ -122,7 +166,7 @@ footer{border-top:1px solid var(--rule);color:var(--muted);font-size:12px;paddin
    <p>광고 제거 상품은 Apple StoreKit을 통해 제공됩니다. 결제 처리와 환불은 Apple이 담당하며, 앱은 구매 상태와 이용 권한을 확인합니다. 앱 운영자는 신용카드 번호 등 결제수단 정보를 직접 수집하거나 저장하지 않습니다.</p>
   </section>
   <section class="policy-section">
-   <h2>3. 정보 처리 목적</h2>
+   <h2><span class="section-number">3.</span><span>정보 처리 목적</span></h2>
    <ul>
     <li>카메라 촬영, 사진 편집, 저장 및 공유 기능 제공</li>
     <li>QR 코드 인식 결과 표시와 이용자가 선택한 동작 지원</li>
@@ -132,7 +176,7 @@ footer{border-top:1px solid var(--rule);color:var(--muted);font-size:12px;paddin
    </ul>
   </section>
   <section class="policy-section">
-   <h2>4. 외부 서비스 이용 및 정보 제공</h2>
+   <h2><span class="section-number">4.</span><span>외부 서비스 이용 및 정보 제공</span></h2>
    <ul>
     <li><strong>Google LLC</strong> — AdMob 광고 제공·측정, 광고 관련 동의 관리 및 부정행위 방지</li>
     <li><strong>Apple Inc.</strong> — App Store 배포, StoreKit 결제·구매 확인 및 이용자가 선택한 iOS 시스템 기능 제공</li>
@@ -142,11 +186,11 @@ footer{border-top:1px solid var(--rule);color:var(--muted);font-size:12px;paddin
    <p class="note">관련 정책: <a class="external" href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침 ↗</a><a class="external" href="https://developers.google.com/admob/ios/privacy/data-disclosure" target="_blank" rel="noopener noreferrer">Google Mobile Ads SDK 데이터 공개 안내 ↗</a><a class="external" href="https://www.apple.com/legal/privacy/ko/" target="_blank" rel="noopener noreferrer">Apple 개인정보 처리방침 ↗</a></p>
   </section>
   <section class="policy-section">
-   <h2>5. 국외 처리</h2>
+   <h2><span class="section-number">5.</span><span>국외 처리</span></h2>
    <p>Google 및 Apple 서비스를 이용하는 과정에서 관련 정보가 대한민국 외 지역의 서버에서 처리·보관될 수 있습니다. 처리 국가, 정보 항목과 보유 기간은 각 서비스의 구성 및 정책에 따라 달라집니다. 이용자가 지정한 FTP/FTPS 서버의 위치는 해당 서버의 운영 환경에 따릅니다.</p>
   </section>
   <section class="policy-section">
-   <h2>6. 보관 및 파기</h2>
+   <h2><span class="section-number">6.</span><span>보관 및 파기</span></h2>
    <ul>
     <li>촬영 사진과 편집 결과물은 이용자의 기기 및 사진 보관함에 저장됩니다. 앱 운영자는 이를 별도 서버에 보관하지 않습니다.</li>
     <li>앱 설정, 전송 프로필 및 진단 로그는 기능 제공과 오류 확인에 필요한 범위에서 기기에 저장됩니다. 이용자는 앱에서 제공하는 삭제 기능을 통해 전송 프로필과 진단 로그 등을 관리할 수 있습니다.</li>
@@ -156,11 +200,11 @@ footer{border-top:1px solid var(--rule);color:var(--muted);font-size:12px;paddin
    </ul>
   </section>
   <section class="policy-section">
-   <h2>7. 안전성 확보 및 전송 보안</h2>
+   <h2><span class="section-number">7.</span><span>안전성 확보 및 전송 보안</span></h2>
    <p>앱은 iOS가 제공하는 데이터 보호 기능을 활용합니다. FTPS 연결은 TLS를 통해 전송 구간을 암호화하지만, 일반 FTP 연결은 암호화되지 않을 수 있습니다. 이용자는 서버 주소와 연결 방식을 확인하고 가능한 경우 FTPS 등 안전한 전송 방식을 선택해야 합니다.</p>
   </section>
   <section class="policy-section">
-   <h2>8. 이용자의 선택과 권리</h2>
+   <h2><span class="section-number">8.</span><span>이용자의 선택과 권리</span></h2>
    <ul>
     <li>카메라 및 사진 보관함 접근 권한은 iOS 설정에서 변경할 수 있습니다.</li>
     <li>전송 프로필, 저장된 연결 정보 및 진단 로그는 앱에서 확인·삭제할 수 있습니다. 전송 프로필을 삭제하면 해당 프로필의 비밀번호도 키체인에서 삭제됩니다.</li>
@@ -170,15 +214,15 @@ footer{border-top:1px solid var(--rule);color:var(--muted);font-size:12px;paddin
    <p>앱의 개인정보 처리에 관한 문의나 요청은 아래 이메일로 연락해 주세요. 이용자가 이메일로 문의하는 경우 발신 이메일 주소와 메시지·첨부파일에 포함된 정보는 문의 답변과 지원을 위해 처리될 수 있습니다.</p>
   </section>
   <section class="policy-section">
-   <h2>9. 아동의 개인정보</h2>
+   <h2><span class="section-number">9.</span><span>아동의 개인정보</span></h2>
    <p>앱은 아동을 주된 대상으로 설계되지 않았으며, 앱 운영자는 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
   </section>
   <section class="policy-section">
-   <h2>10. 방침 변경</h2>
+   <h2><span class="section-number">10.</span><span>방침 변경</span></h2>
    <p>앱 기능, 외부 서비스 또는 관련 법령이 변경되면 본 방침을 수정할 수 있습니다. 변경된 내용과 시행일은 이 페이지에 게시합니다.</p>
   </section>
   <section class="policy-section">
-   <h2>11. 문의</h2>
+   <h2><span class="section-number">11.</span><span>문의</span></h2>
    <p>개인정보 관련 문의 및 요청: 송은석</p>
    <p class="contact"><a href="mailto:eunseokthomas@gmail.com">eunseokthomas@gmail.com</a></p>
   </section>
@@ -194,12 +238,12 @@ footer{border-top:1px solid var(--rule);color:var(--muted);font-size:12px;paddin
  <p class="lead">1250 is an iOS app for taking and editing photos, saving and sharing images, scanning QR codes, and transferring photos through FTP/FTPS. Photos and QR code contents are processed on your device by default. The app operator does not collect or store photos or QR scan results on its own servers. Third-party providers may separately process information when you use advertising, in-app purchases, or other external services.</p>
  <div class="policy">
   <section class="policy-section">
-   <h2>1. Basic Principles</h2>
+   <h2><span class="section-number">1.</span><span>Basic Principles</span></h2>
    <p>You can use the App without creating an account. Camera capture, photo editing, QR code recognition, and app settings are processed on your device by default.</p>
    <p>The App operator does not operate a central server for storing your photos or QR scan results. Photos and related files are sent to a server you specify only when you initiate an FTP/FTPS transfer.</p>
   </section>
   <section class="policy-section">
-   <h2>2. Information Processed and Purposes</h2>
+   <h2><span class="section-number">2.</span><span>Information Processed and Purposes</span></h2>
    <h3>Camera and Photo Information</h3>
    <ul>
     <li>The App accesses the camera and photo library only within the permissions you grant through iOS.</li>
@@ -230,7 +274,7 @@ footer{border-top:1px solid var(--rule);color:var(--muted);font-size:12px;paddin
    <p>The ad-removal product is provided through Apple StoreKit. Apple handles payment processing and refunds, while the App verifies purchase status and entitlement. The App operator does not directly collect or store credit card numbers or other payment method details.</p>
   </section>
   <section class="policy-section">
-   <h2>3. Purposes of Processing</h2>
+   <h2><span class="section-number">3.</span><span>Purposes of Processing</span></h2>
    <ul>
     <li>Providing camera, photo editing, saving, and sharing features</li>
     <li>Displaying QR scan results and supporting actions you choose</li>
@@ -240,7 +284,7 @@ footer{border-top:1px solid var(--rule);color:var(--muted);font-size:12px;paddin
    </ul>
   </section>
   <section class="policy-section">
-   <h2>4. External Services and User-Directed Transfers</h2>
+   <h2><span class="section-number">4.</span><span>External Services and User-Directed Transfers</span></h2>
    <ul>
     <li><strong>Google LLC</strong> — AdMob ad delivery and measurement, advertising consent management, and fraud prevention</li>
     <li><strong>Apple Inc.</strong> — App Store distribution, StoreKit payments and purchase verification, and iOS system features you choose to use</li>
@@ -250,11 +294,11 @@ footer{border-top:1px solid var(--rule);color:var(--muted);font-size:12px;paddin
    <p class="note">Related policies: <a class="external" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy ↗</a><a class="external" href="https://developers.google.com/admob/ios/privacy/data-disclosure" target="_blank" rel="noopener noreferrer">Google Mobile Ads SDK data disclosure ↗</a><a class="external" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy ↗</a></p>
   </section>
   <section class="policy-section">
-   <h2>5. International Processing</h2>
+   <h2><span class="section-number">5.</span><span>International Processing</span></h2>
    <p>When Google and Apple services are used, information may be processed or stored on servers outside the Republic of Korea. The countries, information categories, and retention periods depend on each provider's services and policies. The location of an FTP/FTPS server is determined by the server you choose.</p>
   </section>
   <section class="policy-section">
-   <h2>6. Data Retention and Deletion</h2>
+   <h2><span class="section-number">6.</span><span>Data Retention and Deletion</span></h2>
    <ul>
     <li>Photos and edited images are stored on your device and in your photo library. The App operator does not store them on a separate server.</li>
     <li>App settings, transfer profiles, and diagnostic logs are stored on your device as needed to provide features and troubleshoot issues. You can use the App's deletion controls to manage transfer profiles and diagnostic logs.</li>
@@ -264,11 +308,11 @@ footer{border-top:1px solid var(--rule);color:var(--muted);font-size:12px;paddin
    </ul>
   </section>
   <section class="policy-section">
-   <h2>7. Security and Transfer Protection</h2>
+   <h2><span class="section-number">7.</span><span>Security and Transfer Protection</span></h2>
    <p>The App uses data protection features provided by iOS. FTPS encrypts data in transit using TLS, while standard FTP connections may not be encrypted. Please verify the server address and connection method, and choose a secure transfer method such as FTPS when available.</p>
   </section>
   <section class="policy-section">
-   <h2>8. Your Choices and Rights</h2>
+   <h2><span class="section-number">8.</span><span>Your Choices and Rights</span></h2>
    <ul>
     <li>You can change camera and photo library permissions in iOS Settings.</li>
     <li>You can review and delete transfer profiles, saved connection information, and diagnostic logs in the App. Deleting a transfer profile also deletes its saved password from the Keychain.</li>
@@ -278,15 +322,15 @@ footer{border-top:1px solid var(--rule);color:var(--muted);font-size:12px;paddin
    <p>For questions or requests about the App's privacy practices, contact us by email. If you email us, your email address and any information in your message or attachments may be processed to respond to your inquiry and provide support.</p>
   </section>
   <section class="policy-section">
-   <h2>9. Children's Privacy</h2>
+   <h2><span class="section-number">9.</span><span>Children's Privacy</span></h2>
    <p>The App is not primarily designed for children, and the App operator does not knowingly collect personal information from children.</p>
   </section>
   <section class="policy-section">
-   <h2>10. Changes to This Policy</h2>
+   <h2><span class="section-number">10.</span><span>Changes to This Policy</span></h2>
    <p>This Policy may be updated when app features, third-party services, or applicable laws change. Updates and their effective dates will be posted on this page.</p>
   </section>
   <section class="policy-section">
-   <h2>11. Contact</h2>
+   <h2><span class="section-number">11.</span><span>Contact</span></h2>
    <p>Privacy inquiries and requests: Eunseok Song</p>
    <p class="contact"><a href="mailto:eunseokthomas@gmail.com">eunseokthomas@gmail.com</a></p>
   </section>
@@ -315,6 +359,8 @@ function render(){
  document.getElementById("privacy-home-link").href="../#"+lang;
  document.getElementById("support-link").href="../#support-"+lang;
  document.getElementById("support-link").textContent=lang==="ko"?"앱 지원":"Support";
+ document.getElementById("privacy-home-link").textContent=lang==="ko"?"1250 홈":"1250 Home";
+ document.getElementById("home-link").setAttribute("aria-label",lang==="ko"?"1250 홈":"1250 Home");
  document.title=lang==="ko"?"1250 — 개인정보 처리방침":"1250 — Privacy Policy";
 }
 window.addEventListener("hashchange",render);
