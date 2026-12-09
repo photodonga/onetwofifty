@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://photodonga.github.io/onetwofifty/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://photodonga.github.io/onetwofifty/"/><xhtml:link rel="alternate" hreflang="en" href="https://photodonga.github.io/onetwofifty/en/"/><xhtml:link rel="alternate" hreflang="ja" href="https://photodonga.github.io/onetwofifty/ja/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://photodonga.github.io/onetwofifty/"/></url>
-<url><loc>https://photodonga.github.io/onetwofifty/en/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://photodonga.github.io/onetwofifty/"/><xhtml:link rel="alternate" hreflang="en" href="https://photodonga.github.io/onetwofifty/en/"/><xhtml:link rel="alternate" hreflang="ja" href="https://photodonga.github.io/onetwofifty/ja/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://photodonga.github.io/onetwofifty/"/></url>
-<url><loc>https://photodonga.github.io/onetwofifty/ja/</loc><xhtml:link rel="alternate" hreflang="ko" href="https://photodonga.github.io/onetwofifty/"/><xhtml:link rel="alternate" hreflang="en" href="https://photodonga.github.io/onetwofifty/en/"/><xhtml:link rel="alternate" hreflang="ja" href="https://photodonga.github.io/onetwofifty/ja/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://photodonga.github.io/onetwofifty/"/></url>
-<url><loc>https://photodonga.github.io/onetwofifty/guide/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://photodonga.github.io/onetwofifty/</loc></url>
+  <url><loc>https://photodonga.github.io/onetwofifty/en/</loc></url>
+  <url><loc>https://photodonga.github.io/onetwofifty/ja/</loc></url>
+  <url><loc>https://photodonga.github.io/onetwofifty/guide/</loc></url>
 </urlset>
