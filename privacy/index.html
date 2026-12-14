@@ -452,6 +452,7 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
  <div class="wrap footer-inner">
   <span>© 1250</span>
   <div class="footer-links">
+   <a href="../manual/" id="manual-link">사용 설명서</a>
    <a id="support-link" href="../#support-ko">앱 지원</a>
    <a href="../#ko" id="privacy-home-link">1250 홈</a>
   </div>
@@ -478,6 +479,7 @@ function render(){
  document.getElementById("support-link").textContent=labels[lang].support;
  document.getElementById("privacy-home-link").textContent=labels[lang].home;
  document.getElementById("home-link").setAttribute("aria-label",labels[lang].home);
+ document.getElementById("manual-link").hidden=lang!=="ko";
  document.title=labels[lang].title;
 }
 window.addEventListener("hashchange",render);
