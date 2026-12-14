@@ -268,3 +268,5 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
 .manual .guide-copy ol a { display: inline-block; padding-block: 5px; }
 .manual .guide-copy h3 { margin-top: 30px; }
 .manual .guide-copy h3:first-child { margin-top: 0; }
+.manual .ic { width: 22px; height: 22px; vertical-align: -6px; margin-right: 8px; }
+.manual .ic[src$="control.png"] { width: 30px; height: 30px; vertical-align: -9px; }
