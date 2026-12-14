@@ -271,3 +271,24 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
 .manual .ic { width: 22px; height: 22px; vertical-align: -6px; margin-right: 8px; }
 .manual .ic[src$="control.png"] { width: 30px; height: 30px; vertical-align: -9px; }
 .manual .nw { white-space: nowrap; }
+
+
+/* Press coverage detail page */
+.press-page .press-hero .hero-inner { display: block; }
+.press-page .press-hero .product-name { font-size: 15px; line-height: 1.5; margin: 0 0 12px; }
+.press-page .press-hero h1 { max-width: 21em; margin: 0 0 16px; }
+.press-page .press-hero .intro { max-width: 43em; margin: 0 0 12px; }
+.press-page .press-hero .note { margin: 0; }
+.press-page .details { width: min(calc(100% - var(--gutter) * 2), 900px); }
+.press-page .press-story .guide-copy { max-width: 49em; }
+.press-page .press-story .guide-copy p { margin-bottom: 16px; }
+.press-page .press-story .guide-copy p:last-child { margin-bottom: 0; }
+.press-page .press-story .guide-copy li { margin-bottom: 9px; }
+.press-page .press-quote { margin: 0; padding: 18px 0 18px 22px; border-left: 2px solid var(--ink); color: var(--ink); font-size: clamp(18px, 2vw, 22px); font-weight: 550; line-height: 1.75; }
+.press-page .press-quote-credit { margin-top: 10px; color: var(--muted); text-align: right; }
+.press-page .press-source .download, .press-page .press-cta .download { display: inline-flex; margin-top: 4px; }
+@media (max-width: 700px) {
+  .press-page .press-hero .hero-inner { padding-block: 38px 40px; }
+  .press-page .press-hero h1 { font-size: clamp(28px, 7.6vw, 40px); }
+  .press-page .press-quote { padding-left: 16px; font-size: 17px; }
+}
