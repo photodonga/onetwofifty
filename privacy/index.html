@@ -111,7 +111,6 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
   .policy-section { padding: 16px 0; }
   .lead { font-size: 11pt; margin-top: 16px; padding-bottom: 16px; }
 }
-.footer-links a[hidden] { display: none; }
 </style>
 </head>
 <body>
@@ -462,9 +461,9 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
 <script>
 const langs=["ko","en","ja"];
 const labels={
- ko:{home:"1250 홈",support:"앱 지원",title:"1250 — 개인정보 처리방침"},
- en:{home:"1250 Home",support:"Support",title:"1250 — Privacy Policy"},
- ja:{home:"1250 ホーム",support:"サポート",title:"1250 — プライバシーポリシー"}
+ ko:{manual:"사용 설명서",home:"1250 홈",support:"앱 지원",title:"1250 — 개인정보 처리방침"},
+ en:{manual:"User Manual",home:"1250 Home",support:"Support",title:"1250 — Privacy Policy"},
+ ja:{manual:"使用説明書",home:"1250 ホーム",support:"サポート",title:"1250 — プライバシーポリシー"}
 };
 function render(){
  const requested=location.hash.slice(1);
@@ -480,7 +479,8 @@ function render(){
  document.getElementById("support-link").textContent=labels[lang].support;
  document.getElementById("privacy-home-link").textContent=labels[lang].home;
  document.getElementById("home-link").setAttribute("aria-label",labels[lang].home);
- document.getElementById("manual-link").hidden=lang!=="ko";
+ document.getElementById("manual-link").href="../"+(lang==="ko"?"":lang+"/")+"manual/";
+ document.getElementById("manual-link").textContent=labels[lang].manual;
  document.title=labels[lang].title;
 }
 window.addEventListener("hashchange",render);
