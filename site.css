@@ -301,3 +301,144 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
 .interview-page .press-story .guide-copy ul { margin: 0 0 16px; }
 .interview-page .press-story .guide-copy li { margin-bottom: 10px; }
 .interview-page .press-quote { max-width: 43em; }
+
+
+/* Editorial typesetting for the multilingual interview pages */
+.interview-page { word-break: normal; }
+.interview-page .press-hero .hero-inner {
+  display: block;
+  width: min(calc(100% - var(--gutter) * 2), 760px);
+  margin-inline: auto;
+  padding-block: clamp(52px, 7vw, 82px);
+}
+.interview-page .press-hero .product-name {
+  margin: 0 0 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.interview-page .press-hero h1 {
+  max-width: 19em;
+  margin: 0 0 18px;
+  font-size: clamp(34px, 4.4vw, 52px);
+  line-height: 1.25;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.interview-page .press-hero .intro {
+  max-width: 39em;
+  margin: 0 0 18px;
+  font-size: clamp(16px, 1.7vw, 19px);
+  line-height: 1.8;
+}
+.interview-page .press-hero .note {
+  margin: 0;
+  text-align: left;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.interview-page .language-switch {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: 24px;
+  color: #66686c;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.interview-page .language-switch a {
+  color: inherit;
+  text-decoration: none;
+  padding-block: 4px;
+}
+.interview-page .language-switch a[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.interview-page .article-body {
+  width: min(calc(100% - var(--gutter) * 2), 760px);
+  margin-inline: auto;
+}
+.interview-page .article-section {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: clamp(30px, 4.4vw, 46px) 0;
+  border-bottom: 1px solid var(--rule);
+}
+.interview-page .article-section h2 {
+  margin: 0 0 17px;
+  font-size: clamp(21px, 2.4vw, 25px);
+  line-height: 1.4;
+  letter-spacing: -.035em;
+}
+.interview-page .article-copy {
+  width: 100%;
+  max-width: none;
+  color: #42454a;
+  font-size: 16px;
+  line-height: 1.95;
+  letter-spacing: -.012em;
+  text-align: left;
+  text-wrap: pretty;
+}
+.interview-page .article-copy p {
+  margin: 0 0 1.15em;
+}
+.interview-page .article-copy p:last-child { margin-bottom: 0; }
+.interview-page .article-copy ul {
+  margin: 0 0 1.25em;
+  padding-left: 1.25em;
+  color: #42454a;
+}
+.interview-page .article-copy li { margin: 0 0 .65em; padding-left: .15em; }
+.interview-page .article-copy li:last-child { margin-bottom: 0; }
+.interview-page .article-copy li strong { color: var(--ink); }
+.interview-page .press-quote {
+  max-width: none;
+  margin: 2px 0 12px;
+  padding: 4px 0 4px 20px;
+  border-left: 2px solid var(--ink);
+  color: var(--ink);
+  font-size: clamp(18px, 2.2vw, 22px);
+  font-weight: 550;
+  line-height: 1.7;
+}
+.interview-page .press-quote-credit {
+  margin: 0 0 1.25em;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: left;
+}
+.interview-page .translation-note { display: block; margin-top: 3px; font-size: 11px; color: var(--muted); }
+.interview-page .press-meta { margin: 0 0 8px; color: var(--muted); font-size: 12px; line-height: 1.6; }
+.interview-page .article-source .download { margin-top: 4px; }
+.interview-page .article-copy a:not(.download) { color: var(--ink); font-weight: 650; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.interview-page .article-related { border-bottom: 0; padding-bottom: clamp(42px, 5vw, 60px); }
+.interview-page[lang="en"] { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+.interview-page[lang="en"] .press-hero h1 { max-width: 17em; letter-spacing: -.035em; line-height: 1.14; }
+.interview-page[lang="en"] .article-copy { font-size: 16px; line-height: 1.82; letter-spacing: 0; }
+.interview-page[lang="en"] .article-section h2 { letter-spacing: -.025em; }
+.interview-page[lang="ja"] { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif; line-break: strict; }
+.interview-page[lang="ja"] .press-hero h1 { max-width: 18em; font-size: clamp(30px, 4vw, 46px); letter-spacing: .01em; line-height: 1.5; }
+.interview-page[lang="ja"] .press-hero .intro { line-height: 1.9; letter-spacing: .01em; }
+.interview-page[lang="ja"] .article-copy { font-size: 15.5px; line-height: 2.05; letter-spacing: .015em; }
+.interview-page[lang="ja"] .article-section h2 { letter-spacing: .01em; line-height: 1.6; }
+.interview-page[lang="ja"] .article-copy ul { padding-left: 1.35em; }
+@media (max-width: 700px) {
+  .interview-page .press-hero .hero-inner { padding-block: 34px 32px; }
+  .interview-page .press-hero h1 { font-size: clamp(29px, 7.5vw, 38px); line-height: 1.3; margin-bottom: 13px; }
+  .interview-page .press-hero .intro { font-size: 15px; line-height: 1.8; margin-bottom: 13px; }
+  .interview-page .language-switch { margin-top: 17px; gap: 10px; }
+  .interview-page .article-section { padding: 27px 0 29px; }
+  .interview-page .article-section h2 { font-size: 20px; margin-bottom: 12px; }
+  .interview-page .article-copy { font-size: 15px; line-height: 1.9; }
+  .interview-page .press-quote { padding-left: 15px; font-size: 17px; }
+  .interview-page[lang="en"] .article-copy { font-size: 15px; line-height: 1.78; }
+  .interview-page[lang="ja"] .press-hero h1 { font-size: clamp(27px, 7vw, 35px); line-height: 1.5; }
+  .interview-page[lang="ja"] .article-copy { font-size: 15px; line-height: 2; }
+}
