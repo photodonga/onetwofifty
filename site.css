@@ -292,3 +292,12 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
   .press-page .press-hero h1 { font-size: clamp(28px, 7.6vw, 40px); }
   .press-page .press-quote { padding-left: 16px; font-size: 17px; }
 }
+
+
+/* Related press coverage link */
+.press-page .press-related { border-top: 1px solid var(--rule); }
+.press-page .press-related .guide-copy { max-width: 49em; }
+.press-page .press-related .guide-copy a { color: var(--ink); font-weight: 600; }
+.interview-page .press-story .guide-copy ul { margin: 0 0 16px; }
+.interview-page .press-story .guide-copy li { margin-bottom: 10px; }
+.interview-page .press-quote { max-width: 43em; }
