@@ -442,3 +442,25 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 12px
   .interview-page[lang="ja"] .press-hero h1 { font-size: clamp(27px, 7vw, 35px); line-height: 1.5; }
   .interview-page[lang="ja"] .article-copy { font-size: 15px; line-height: 2; }
 }
+
+/* Homepage reading order and compact, accessible FAQ */
+.home-guides .home-guide-item + .home-guide-item { border-top: 1px solid var(--rule); margin-top: 20px; padding-top: 20px; }
+.home-guides .home-guide-item h3 { margin: 0 0 7px; font-size: 16px; }
+.home-guides .home-guide-item p { margin-bottom: 7px; }
+.home-faq-list { min-width: 0; }
+.home-faq-list details { border-bottom: 1px solid var(--rule); }
+.home-faq-list details:last-child { border-bottom: 0; }
+.home-faq-list summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 48px; padding: 12px 0; cursor: pointer; font-weight: 600; line-height: 1.55; list-style: none; }
+.home-faq-list summary::-webkit-details-marker { display: none; }
+.home-faq-list summary::after { content: "+"; flex: 0 0 auto; font-size: 20px; font-weight: 400; color: var(--muted); }
+.home-faq-list details[open] summary::after { content: "−"; }
+.home-faq-list details p { margin: 0 0 16px; color: var(--muted); line-height: 1.75; }
+.home-faq-list summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.lang-panel > .press { padding-bottom: var(--section-space); }
+.lang-panel > .home-guides, .lang-panel > .faq, .lang-panel > .home-download { padding-top: var(--section-space); border-top: 1px solid var(--rule); }
+.home-download .download { display: inline-flex; }
+@media (max-width: 700px) {
+  .lang-panel > .home-guides, .lang-panel > .faq, .lang-panel > .home-download { padding-top: var(--section-space); }
+  .home-faq-list summary, .home-faq-list details p { font-size: 15px; }
+  .home-download .download { width: 100%; justify-content: center; }
+}
